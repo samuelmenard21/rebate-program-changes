@@ -1,0 +1,77 @@
+{
+  "name": "home-energy-rebate-programs-2026-12",
+  "title": "Home energy rebate programs that changed in Canada and the US",
+  "version": "2026-12",
+  "created": "2026-12-07",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://homepowerrebate.com/data-release/",
+  "resources": [
+    {
+      "name": "rebate-changes",
+      "path": "rebate-changes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "change",
+            "type": "string",
+            "description": "added, status_changed or amount_changed, compared with the baseline."
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Stable id of the fact, e.g. federal-0-national-heat-pump-rebate. A program keeps its id when its amount or status changes in our files."
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Province, state or other area the rule applies to (federal facts are 'Canada (federal)')."
+          },
+          {
+            "name": "program",
+            "type": "string",
+            "description": "Program name as the administrator calls it."
+          },
+          {
+            "name": "status_now",
+            "type": "string",
+            "description": "Status today."
+          },
+          {
+            "name": "status_was",
+            "type": "string",
+            "description": "Status at the baseline (status_changed rows)."
+          },
+          {
+            "name": "amount_now",
+            "type": "string",
+            "description": "Amount today."
+          },
+          {
+            "name": "amount_was",
+            "type": "string",
+            "description": "Amount at the baseline (amount_changed rows)."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Official page the rule was read from (utility, government or program administrator)."
+          },
+          {
+            "name": "verified_on",
+            "type": "date",
+            "description": "ISO date we last read that page."
+          }
+        ]
+      }
+    }
+  ]
+}
